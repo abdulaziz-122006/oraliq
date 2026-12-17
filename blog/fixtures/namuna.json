@@ -1,0 +1,88 @@
+[
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Texnologiya"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": {
+      "name": "Ta'lim"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 3,
+    "fields": {
+      "name": "Sport"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "title": "Sun'iy intellekt nima?",
+      "author": "Abdulaziz",
+      "content": "Sun'iy intellekt — kompyuterning o'rganish qobiliyati.",
+      "views": 120,
+      "is_published": true,
+      "created_at": "2026-12-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "title": "Imtihonga qanday tayyorlanish kerak",
+      "author": "Abdulaziz",
+      "content": "Rejalashtirish, takrorlash va dam olish.",
+      "views": 85,
+      "is_published": true,
+      "created_at": "2026-12-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "category": 3,
+      "title": "Futbol bo'yicha yangiliklar",
+      "author": "Mehmon muallif",
+      "content": "Mahalliy chempionat natijalari.",
+      "views": 40,
+      "is_published": false,
+      "created_at": "2026-12-03T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 4,
+    "fields": {
+      "category": 1,
+      "title": "Python yoki JavaScript?",
+      "author": "Abdulaziz",
+      "content": "Ikkala tilning afzalliklari haqida.",
+      "views": 210,
+      "is_published": true,
+      "created_at": "2026-12-04T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 5,
+    "fields": {
+      "category": 2,
+      "title": "Ingliz tilini o'rganish sirlari",
+      "author": "Mehmon muallif",
+      "content": "Har kuni 20 daqiqa mashq qiling.",
+      "views": 0,
+      "is_published": false,
+      "created_at": "2026-12-05T09:00:00Z"
+    }
+  }
+]

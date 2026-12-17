@@ -1,0 +1,27 @@
+{% extends "blog/base.html" %}
+
+{% block title %}{{ post.title }}{% endblock %}
+
+{% block content %}
+<article class="detail">
+  <span class="badge">{{ post.category }}</span>
+  <h1>{{ post.title }}</h1>
+
+  <table>
+    <tr><th>Muallif</th><td>{{ post.author|default:"—" }}</td></tr>
+    <tr><th>Matn</th><td>{{ post.content|linebreaksbr|default:"—" }}</td></tr>
+    <tr><th>Ko'rishlar soni</th><td>{{ post.views }}</td></tr>
+    <tr><th>Chop etilganmi</th><td>{% if post.is_published %}Ha{% else %}Yo'q{% endif %}</td></tr>
+    <tr><th>Qo'shilgan vaqt</th><td>{{ post.created_at|date:"d.m.Y H:i" }}</td></tr>
+  </table>
+
+  <div class="actions">
+    <a href="{% url 'update' post.pk %}" class="btn">✏️ Tahrirlash</a>
+    <form method="post" action="{% url 'delete' post.pk %}" class="delete-form">
+      {% csrf_token %}
+      <button type="submit" class="btn btn-red">🗑 O'chirish</button>
+    </form>
+    <a href="{% url 'index' %}" class="btn btn-gray">← Orqaga</a>
+  </div>
+</article>
+{% endblock %}
